@@ -135,7 +135,7 @@ export function ContactForm() {
       <div className="flex flex-col gap-3 sm:flex-row sm:items-center sm:justify-between">
         <button
           type="submit"
-          className="inline-flex items-center justify-center rounded-full bg-ink px-6 py-3 text-[11px] font-medium uppercase tracking-[0.16em] text-canvas transition-colors duration-300 hover:bg-accent hover:text-cream"
+          className="inline-flex items-center justify-center rounded-full bg-accent px-5 py-3 text-sm font-medium text-ink transition duration-300 hover:-translate-y-0.5 hover:bg-[#009e84]"
         >
           Preparar mensaje
         </button>

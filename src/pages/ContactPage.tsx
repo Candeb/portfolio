@@ -1,4 +1,5 @@
 import { ContactForm } from "@/components/contact/ContactForm";
+import { FlowerRow } from "@/components/ui/Flower";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { profile, socialLinks } from "@/content/site";
 import { usePageTitle } from "@/hooks/usePageTitle";
@@ -8,16 +9,18 @@ export function ContactPage() {
 
   return (
     <>
-      <PageHeader label="Contacto" title="Hablemos">
+      <PageHeader label="Contacto" title="Hablemos" tone="orange">
         Contame qué hay que construir, para quién y en qué punto está. Si todavía es una idea, también sirve.
       </PageHeader>
 
-      <div className="mx-auto grid w-full max-w-6xl gap-12 px-5 py-14 md:grid-cols-[0.8fr_1.2fr] md:px-8 md:py-20">
+      <div className="mx-auto w-full max-w-6xl px-5 pt-14 pb-14 md:px-8 md:pb-20">
+        <FlowerRow start={7} />
+        <div className="grid gap-12 md:grid-cols-[0.8fr_1.2fr] md:pb-6">
         <aside>
           <p className="text-sm leading-relaxed text-muted">
             También podés escribir directo. Estos datos salen de <span className="text-ink">src/content/site.ts</span>.
           </p>
-          <a href={`mailto:${profile.email}`} className="mt-6 inline-block font-display text-2xl uppercase leading-none hover:text-accent">
+          <a href={`mailto:${profile.email}`} className="mt-6 inline-block text-lg font-medium hover:text-accent">
             {profile.email}
           </a>
           <ul className="mt-6 grid gap-2">
@@ -35,6 +38,7 @@ export function ContactPage() {
           </ul>
         </aside>
         <ContactForm />
+        </div>
       </div>
     </>
   );

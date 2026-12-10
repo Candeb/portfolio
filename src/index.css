@@ -2,22 +2,23 @@
 
 @theme {
   --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
-  --font-display: "Oswald", "Arial Narrow", sans-serif;
-  --font-serif: "Instrument Serif", Georgia, serif;
+  --font-display: "Plus Jakarta Sans", "DM Sans", ui-sans-serif, system-ui, sans-serif;
   --font-mono: "DM Sans", ui-sans-serif, system-ui, sans-serif;
 
-  --color-wine: #280822;
-  --color-blush: #ddc8c5;
-  --color-cream: #ede4d3;
-  --color-canvas: #280822;
-  --color-canvas-raised: #34102c;
-  --color-line: #5a3348;
-  --color-ink: #ede4d3;
-  --color-muted: #cbb6b4;
-  --color-faint: #a88e96;
-  --color-accent: #e06c8f;
-  --color-accent-ink: #280822;
-  --color-danger: #ffb4c8;
+  --color-canvas: #f6f3ee;
+  --color-canvas-raised: #ffffff;
+  --color-ink: #141414;
+  --color-muted: #3a3a3a;
+  --color-faint: #5c5c5c;
+  --color-line: #e4dfd8;
+  --color-cream: #fffdfb;
+  --color-accent: #00c9a7;
+  --color-accent-ink: #141414;
+  --color-mint: #00d4b4;
+  --color-violet: #5428f5;
+  --color-orange: #ff6200;
+  --color-butter: #ff6200;
+  --color-danger: #b42318;
 }
 
 @layer base {
@@ -31,8 +32,8 @@
   }
 
   ::selection {
-    background: var(--color-accent);
-    color: var(--color-cream);
+    background: var(--color-violet);
+    color: #fff;
   }
 
   :focus-visible {
@@ -41,23 +42,143 @@
   }
 }
 
-/* Fondo claro de la referencia. Redefine los tokens para que el texto y las superficies hereden el contraste. */
-.tone-blush {
-  background-color: var(--color-blush);
-  color: var(--color-wine);
-  --color-canvas: #ddc8c5;
-  --color-canvas-raised: #e7d6d2;
-  --color-ink: #280822;
-  --color-muted: #5c3348;
-  --color-faint: #7d5366;
-  --color-line: #c9aea9;
+.band-light {
+  color: #141414;
+}
+
+.band-light .text-muted,
+.band-light .text-faint,
+.band-light .text-accent {
+  color: #141414;
+}
+
+.band-light a:hover {
+  color: #3a18c9;
+}
+
+.band-light a.hover\:text-white:hover,
+.band-dark a.hover\:text-white:hover {
+  color: #fff;
+}
+
+.band-dark {
+  color: #fff;
+}
+
+.band-dark .text-muted,
+.band-dark .text-faint {
+  color: rgba(255, 255, 255, 0.86);
+}
+
+.band-dark .text-ink {
+  color: #fff;
+}
+
+.band-dark .text-accent {
+  color: #7dffe8;
+}
+
+.band-dark a:hover {
+  color: #ffe14a;
+}
+
+.step-no {
+  color: var(--color-accent);
+}
+
+.steps li:nth-child(2) .step-no {
+  color: var(--color-violet);
+}
+
+.steps li:nth-child(3) .step-no {
+  color: var(--color-orange);
+}
+
+.steps li:nth-child(4) .step-no {
+  color: var(--color-ink);
+}
+
+@layer components {
+  .flower {
+    display: inline-block;
+    transform-origin: center;
+    transition: transform 0.35s ease;
+  }
+
+  .flower-spin:hover {
+    transform: rotate(18deg) scale(1.08);
+  }
+
+  .flower-pop:hover {
+    transform: scale(1.24);
+  }
+
+  .flower-tilt:hover {
+    transform: rotate(-16deg) translateY(-6px);
+  }
+
+  .flower-lift:hover {
+    transform: translateY(-12px);
+  }
+
+  .flower-wiggle:hover {
+    animation: flower-wiggle 0.45s ease;
+  }
+
+  .flower-pulse:hover {
+    animation: flower-pulse 0.55s ease;
+  }
+
+  .flower-wheel {
+    cursor: pointer;
+    border: 0;
+    padding: 0;
+    background: transparent;
+    line-height: 0;
+  }
+
+  .flower-wheel:hover,
+  .flower-wheel:active,
+  .flower-wheel:focus-visible {
+    transition: none;
+    animation: flower-wheel 0.85s linear infinite;
+  }
+}
+
+@keyframes flower-wiggle {
+  0%,
+  100% {
+    transform: rotate(0deg);
+  }
+  30% {
+    transform: rotate(12deg);
+  }
+  60% {
+    transform: rotate(-12deg);
+  }
+}
+
+@keyframes flower-wheel {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes flower-pulse {
+  0%,
+  100% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.16) rotate(6deg);
+  }
 }
 
 @supports (animation-timeline: view()) {
   .reveal {
     opacity: 0;
-    transform: translateY(32px);
-    animation: rise 0.9s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+    transform: translateY(24px);
+    animation: rise 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
     animation-timeline: view();
     animation-range: entry 0% entry 35%;
   }
@@ -75,9 +196,21 @@
     scroll-behavior: auto;
   }
 
-  .reveal {
+  .reveal,
+  .flower,
+  .flower:hover,
+  .flower-spin:hover,
+  .flower-pop:hover,
+  .flower-tilt:hover,
+  .flower-lift:hover,
+  .flower-wiggle:hover,
+  .flower-pulse:hover,
+  .flower-wheel:hover,
+  .flower-wheel:active,
+  .flower-wheel:focus-visible {
     opacity: 1;
     transform: none;
     animation: none;
+    transition: none;
   }
 }

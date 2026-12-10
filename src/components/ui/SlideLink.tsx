@@ -16,12 +16,12 @@ export function SlideLink({ to, end = false, children, className = "", onClick }
       end={end}
       onClick={onClick}
       className={({ isActive }) =>
-        `group inline-flex overflow-hidden uppercase tracking-[0.14em] ${isActive ? "opacity-100" : "opacity-60 hover:opacity-100"} ${className}`
+        `group inline-flex h-5 overflow-hidden text-sm ${isActive ? "text-ink" : "text-muted hover:text-ink"} ${className}`
       }
     >
-      <span className="flex flex-col transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:-translate-y-1/2">
-        <span className="py-0.5 leading-none">{children}</span>
-        <span className="py-0.5 leading-none" aria-hidden="true">
+      <span className="flex h-10 shrink-0 flex-col self-start transition-transform duration-500 ease-[cubic-bezier(0.16,1,0.3,1)] group-hover:-translate-y-1/2">
+        <span className="flex h-5 shrink-0 items-center leading-none">{children}</span>
+        <span className="flex h-5 shrink-0 items-center leading-none" aria-hidden="true">
           {children}
         </span>
       </span>

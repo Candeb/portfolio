@@ -7,9 +7,8 @@ type SectionLabelProps = {
 
 export function SectionLabel({ index, children }: SectionLabelProps) {
   return (
-    <p className="text-[11px] uppercase tracking-[0.2em] text-faint">
-      {index ? <span className="text-accent">{index}</span> : null}
-      {index ? "  ·  " : null}
+    <p className="inline-flex items-center gap-2 text-sm font-medium text-accent">
+      {index ? <span className="text-faint">{index}</span> : null}
       {children}
     </p>
   );

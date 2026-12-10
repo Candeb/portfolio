@@ -35,20 +35,18 @@ export function Header() {
 
   return (
     <>
-      <header
-        className={`fixed inset-x-0 top-0 z-50 ${open ? "text-wine" : "text-white mix-blend-difference"}`}
-      >
-        <div className="mx-auto flex h-20 w-full max-w-6xl items-center justify-between px-5 md:px-8">
+      <header className="fixed inset-x-0 top-0 z-50 border-b border-line bg-canvas/85 text-ink backdrop-blur">
+        <div className="mx-auto flex h-16 w-full max-w-6xl items-center justify-between px-5 md:px-8">
           <NavLink
             to="/"
             end
             onClick={() => setOpen(false)}
-            className="font-display text-2xl uppercase leading-none tracking-wide"
+            className="font-display text-lg font-semibold tracking-tight"
           >
             {profile.name}
           </NavLink>
 
-          <nav aria-label="Principal" className="hidden items-center gap-8 text-[11px] md:flex">
+          <nav aria-label="Principal" className="hidden items-center gap-7 md:flex">
             {navItems.map((item) => (
               <SlideLink key={item.to} to={item.to} end={item.to === "/"}>
                 {item.label}
@@ -77,17 +75,17 @@ export function Header() {
       <div
         id="menu-movil"
         inert={open ? undefined : true}
-        className={`fixed inset-0 z-40 bg-blush text-wine md:hidden ${open ? "visible" : "invisible"}`}
+        className={`fixed inset-0 z-40 bg-canvas text-ink md:hidden ${open ? "visible" : "invisible"}`}
       >
-        <nav aria-label="Móvil" className="flex h-full flex-col justify-center px-5 pt-16">
+        <nav aria-label="Móvil" className="flex h-full flex-col justify-center px-6 pt-16">
           <ul>
             {navItems.map((item, index) => (
-              <li key={item.to} className="overflow-hidden border-t border-wine/15">
+              <li key={item.to} className="overflow-hidden border-t border-line">
                 <NavLink
                   to={item.to}
                   end={item.to === "/"}
                   onClick={() => setOpen(false)}
-                  className={`block py-3 font-display text-5xl uppercase leading-none transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] hover:text-accent ${open ? "translate-y-0" : "translate-y-full"}`}
+                  className={`block py-4 font-display text-4xl tracking-tight transition-transform duration-700 ease-[cubic-bezier(0.16,1,0.3,1)] hover:text-accent ${open ? "translate-y-0" : "translate-y-full"}`}
                   style={{ transitionDelay: open ? `${120 + index * 70}ms` : "0ms" }}
                 >
                   {item.label}

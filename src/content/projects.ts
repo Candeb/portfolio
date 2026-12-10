@@ -34,7 +34,7 @@ export const projects: readonly Project[] = [
       "Validación del horario en el servidor, no solo en el formulario.",
       "Vista usable en el teléfono, que es donde el equipo mira la agenda.",
     ],
-    accent: "#e06c8f",
+    accent: "#00d4b4",
     featured: true,
   },
   {
@@ -55,7 +55,7 @@ export const projects: readonly Project[] = [
       "El pedido guarda productos, cantidades y un estado.",
       "El alcance quedó en encargos, sin pagos ni carrito abandonado.",
     ],
-    accent: "#ede4d3",
+    accent: "#5428f5",
     featured: true,
   },
   {
@@ -76,7 +76,7 @@ export const projects: readonly Project[] = [
       "Cada tarjeta muestra responsable y el último cambio.",
       "Pensado para un equipo, no para reemplazar una suite completa.",
     ],
-    accent: "#e8bc6b",
+    accent: "#ff6200",
     featured: false,
   },
 ];

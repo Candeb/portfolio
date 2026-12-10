@@ -6,7 +6,7 @@ export const profile = {
   github: "https://github.com/tu-usuario",
   linkedin: "https://www.linkedin.com/in/tu-usuario",
   availability: "Abierta a proyectos y equipos",
-  headline: "Construyo productos web de punta a punta.",
+  headline: "Imagino, luego existo",
   summary:
     "Diseño la experiencia, la programo y la conecto con los datos. El resultado es una aplicación que se puede usar, no solo una pantalla.",
 };
@@ -96,7 +96,7 @@ export const skillGroups = [
 ] as const;
 
 export const aboutParagraphs = [
-  "Este texto es la base de tu presentación. Reemplazalo por quién sos, qué te gusta construir y en qué contexto trabajás hoy.",
+  "Soy una persona curiosa, creativa y perseverante. Me gusta entender cómo funcionan las cosas, explorar posibilidades y encontrar distintas formas de llegar a un resultado. No creo que haya una sola manera de resolver un problema: me gusta investigar, probar, cambiar de estrategia y replantear las ideas hasta encontrar una solución que tenga sentido.",
   "Contá un proyecto en el que hayas recorrido más de una capa: interfaz, lógica y datos. Quien lee un portfolio full stack quiere ver ese recorrido.",
   "Cerrá con el tipo de equipo o de problema que estás buscando. La página tiene que dejar en claro si tiene sentido escribirte.",
 ] as const;
