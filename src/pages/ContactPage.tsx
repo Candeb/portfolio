@@ -1,5 +1,4 @@
 import { ContactForm } from "@/components/contact/ContactForm";
-import { FlowerRow } from "@/components/ui/Flower";
 import { PageHeader } from "@/components/ui/PageHeader";
 import { profile, socialLinks } from "@/content/site";
 import { usePageTitle } from "@/hooks/usePageTitle";
