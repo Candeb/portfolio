@@ -1,7 +1,7 @@
 import { aboutParagraphs, education, experience } from "@/content/site";
+import { Portrait } from "@/components/about/Portrait";
 import { SkillGrid } from "@/components/skills/SkillGrid";
-import { FlowerRow } from "@/components/ui/Flower";
-import { PageHeader } from "@/components/ui/PageHeader";
+import { SectionLabel } from "@/components/ui/SectionLabel";
 import { usePageTitle } from "@/hooks/usePageTitle";
 
 export function AboutPage() {
@@ -9,14 +9,23 @@ export function AboutPage() {
 
   return (
     <>
-      <PageHeader label="Sobre mí" title="El contexto detrás del código" tone="mint">
-        Una página aparte para lo que no entra en la landing: trayectoria, formación y la forma de
-        trabajo.
-      </PageHeader>
+      <header className="band-light relative min-h-[28rem] overflow-hidden bg-mint md:min-h-[33rem]">
+        <div className="mx-auto grid h-full min-h-[28rem] w-full max-w-6xl items-stretch gap-6 px-5 md:min-h-[33rem] md:grid-cols-[1.05fr_0.95fr] md:px-8">
+          <div className="flex flex-col justify-center py-28 md:py-32">
+            <SectionLabel>El contexto detrás del código</SectionLabel>
+            <h1 className="mt-4 max-w-xl font-display text-4xl font-semibold tracking-tight text-balance md:text-6xl">
+              Hola, soy Candela
+            </h1>
+            <p className="mt-5 max-w-xl text-lg leading-relaxed text-muted">
+            Programando encontré un espacio donde puedo combinar la lógica y la creatividad: imaginar, investigar, probar y transformar ideas en algo real. 
+            </p>
+          </div>
+          <Portrait />
+        </div>
+      </header>
 
       <div className="mx-auto grid w-full max-w-6xl gap-16 px-5 py-14 md:px-8 md:py-20">
         <div>
-          <FlowerRow start={5} />
           <div className="grid max-w-3xl gap-5 text-lg leading-relaxed text-muted">
             {aboutParagraphs.map((paragraph) => (
               <p key={paragraph}>{paragraph}</p>

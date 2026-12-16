@@ -14,7 +14,7 @@ export function ContactPage() {
       </PageHeader>
 
       <div className="mx-auto w-full max-w-6xl px-5 pt-14 pb-14 md:px-8 md:pb-20">
-        <FlowerRow start={7} />
+      
         <div className="grid gap-12 md:grid-cols-[0.8fr_1.2fr] md:pb-6">
         <aside>
           <p className="text-sm leading-relaxed text-muted">

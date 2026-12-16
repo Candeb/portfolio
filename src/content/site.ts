@@ -96,32 +96,67 @@ export const skillGroups = [
 ] as const;
 
 export const aboutParagraphs = [
-  "Soy una persona curiosa, creativa y perseverante. Me gusta entender cómo funcionan las cosas, explorar posibilidades y encontrar distintas formas de llegar a un resultado. No creo que haya una sola manera de resolver un problema: me gusta investigar, probar, cambiar de estrategia y replantear las ideas hasta encontrar una solución que tenga sentido.",
-  "Contá un proyecto en el que hayas recorrido más de una capa: interfaz, lógica y datos. Quien lee un portfolio full stack quiere ver ese recorrido.",
-  "Cerrá con el tipo de equipo o de problema que estás buscando. La página tiene que dejar en claro si tiene sentido escribirte.",
+  "Soy una persona curiosa, creativa y perseverante. Me interesa entender cómo funcionan las cosas, explorar posibilidades y encontrar distintas formas de llegar a un resultado.",
+  "Cuando me enfrento a un problema, suelo empezar con muchas ideas dando vueltas. Necesito bajarlas a papel, ordenarlas, encontrar conexiones y explorar distintas posibilidades. Así voy desenredando las cosas hasta encontrar una solución que tenga sentido. No me aferro a una primera idea: cambiar de estrategia, replantear el problema y probar otros caminos también son parte del proceso.",
+  "Creo que una solución no está terminada si solamente es funcional. También importa cómo se ve, cómo se siente y qué experiencia ofrece a quien la utiliza.",
+  "Hoy busco participar en proyectos donde lo que se construye tenga una utilidad real, mejore una experiencia o resuelva una necesidad. Quiero aportar mis conocimientos, mi creatividad y mis ganas de encontrar nuevas formas de hacer las cosas.",
+] as const;
+
+export const workingMethod = [
+  {
+    title: "Del caos al orden.",
+    text: "Generalmente tengo muchas cosas dando vueltas en la cabeza. Necesito bajarlas a papel, escribirlas como vengan, cambiarlas de lugar, separarlas por temas. Así voy desenredando las ideas y empiezan a aparecer las conexiones.",
+  },
+  {
+    title: "Entender antes de resolver.",
+    text: "Me gusta entender las cosas desde cero. Investigar, probar distintas posibilidades y encontrar la lógica detrás del problema. No creo que haya una sola forma de llegar a un resultado, y cambiar de estrategia o de mirada también es parte del proceso.",
+  },
+  {
+    title: "Que funcione, pero que también se sienta bien.",
+    text: "Para mí, una solución no está terminada si solamente es funcional. Me importan los detalles, la estética y la experiencia de quien la utiliza. Creo que la belleza también está en las cosas prácticas, en las que hacen que todo sea más fácil.",
+  },
 ] as const;
 
 export const experience = [
   {
-    period: "2024 — actualidad",
-    role: "Rol que tuviste",
-    place: "Proyecto o empresa",
+    period: "Feb 2026 — Jun 2026",
+    role: " Desarrolladora Backend",
+    place: "SIG S.A.: Soluciones Informáticas Globales",
     description:
-      "Una o dos líneas sobre qué construiste y cuál fue tu parte. Si tocaste frontend y backend, decilo.",
+      "Desarrollo de automatizaciones con Python para consultar APIs, generar archivos y exportarlos diariamente a servidores externos."
+  },
+ 
+  {
+    period: "May 2025 — Jul 2025",
+    role: "Desarrolladora Frontend",
+    place: "Proyectos freelance",
+    description:
+      "Diseño, desarrollo y despliegue de sitios web utilizando React.  josevpaoletti.com.ar     ecosupermercado.ar",
+  }, {
+    period: "Feb 2024 — Feb 2026",
+    role: "Desarrolladora Frontend",
+    place: "WAPE SRL",
+    description:
+      "Desarrollo de funcionalidades para aplicaciones web y móviles, integraciones con APIs y mejoras de experiencia de usuario.",
   },
   {
-    period: "2023 — 2024",
-    role: "Otro rol o práctica",
-    place: "Otro lugar",
+    period: "Feb 2024 — Ago 2024",
+    role: " Desarrolladora Frontend VTEX IO",
+    place: "Pierce Commerce",
     description:
-      "Segundo bloque para mostrar continuidad. Podés sumar o sacar entradas en src/content/site.ts.",
+      "Desarrollo y personalización de tiendas ecommerce con React y VTEX IO. Implementación de componentes y funcionalidades a partir de los requerimientos de cada cliente. ",
   },
 ] as const;
 
 export const education = [
   {
-    period: "Año — año",
-    title: "Título o curso",
-    place: "Institución",
+    period: "2024 — 2026",
+    title: "Tecnicatura Superior en Programación Full Stack",
+    place: "Teclab Instituto Técnico Superior",
+  },
+  {
+    period: "2022 – 2023",
+    title: "Bootcamp intensivo Full Stack",
+    place: "NUCBA",
   },
 ] as const;
