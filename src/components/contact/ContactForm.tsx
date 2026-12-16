@@ -139,9 +139,9 @@ export function ContactForm() {
         >
           Preparar mensaje
         </button>
-        <p className="text-sm text-faint">
+        {/* <p className="text-sm text-faint">
           Todavía no hay servidor: el formulario abre tu correo hacia {profile.email}.
-        </p>
+        </p> */}
       </div>
 
       {status ? (

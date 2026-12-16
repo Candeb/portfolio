@@ -17,7 +17,7 @@ export function ContactPage() {
         <div className="grid gap-12 md:grid-cols-[0.8fr_1.2fr] md:pb-6">
         <aside>
           <p className="text-sm leading-relaxed text-muted">
-            También podés escribir directo. Estos datos salen de <span className="text-ink">src/content/site.ts</span>.
+            También podés escribir directo:
           </p>
           <a href={`mailto:${profile.email}`} className="mt-6 inline-block text-lg font-medium hover:text-accent">
             {profile.email}
