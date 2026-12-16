@@ -21,7 +21,7 @@ export function ApproachSection() {
         </p>
       </div>
 
-      <ul className="mt-14 grid gap-8 md:grid-cols-3">
+      <ul className="mt-14 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
         {principles.map((principle) => (
           <li key={principle.title}>
             <h3 className="font-display text-xl font-semibold tracking-tight">{principle.title}</h3>

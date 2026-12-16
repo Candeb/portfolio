@@ -14,12 +14,12 @@ export function ContactPage() {
 
       <div className="mx-auto w-full max-w-6xl px-5 pt-14 pb-14 md:px-8 md:pb-20">
         {/* <FlowerRow start={7} /> */}
-        <div className="grid gap-12 md:grid-cols-[0.8fr_1.2fr] md:pb-6">
+        <div className="grid gap-12 lg:grid-cols-[0.8fr_1.2fr] lg:pb-6">
         <aside>
           <p className="text-sm leading-relaxed text-muted">
             También podés escribir directo:
           </p>
-          <a href={`mailto:${profile.email}`} className="mt-6 inline-block text-lg font-medium hover:text-accent">
+          <a href={`mailto:${profile.email}`} className="mt-6 inline-block max-w-full text-lg font-medium break-words hover:text-accent">
             {profile.email}
           </a>
           <ul className="mt-6 grid gap-2">

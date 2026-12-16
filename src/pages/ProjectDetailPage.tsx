@@ -91,7 +91,7 @@ function ProjectDetail({ project }: { project: Project }) {
         <div className="border-t border-line">
           <div className="mx-auto flex w-full max-w-6xl flex-col gap-3 px-5 py-10 md:flex-row md:items-center md:justify-between md:px-8">
             <p className="text-sm text-faint">Siguiente</p>
-            <Link to={`/proyectos/${next.slug}`} className="font-display text-2xl font-semibold tracking-tight hover:text-accent">
+            <Link to={`/proyectos/${next.slug}`} className="min-w-0 font-display text-2xl font-semibold tracking-tight break-words hover:text-accent">
               {next.title} →
             </Link>
           </div>

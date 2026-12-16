@@ -10,8 +10,8 @@ export function AboutPage() {
   return (
     <>
       <header className="band-light relative min-h-[28rem] overflow-hidden bg-mint md:min-h-[33rem]">
-        <div className="mx-auto grid h-full min-h-[28rem] w-full max-w-6xl items-stretch gap-6 px-5 md:min-h-[33rem] md:grid-cols-[1.05fr_0.95fr] md:px-8">
-          <div className="flex flex-col justify-center py-28 md:py-32">
+        <div className="mx-auto grid h-full min-h-[28rem] w-full max-w-6xl items-stretch gap-2 px-5 md:min-h-[33rem] md:px-8 lg:grid-cols-[1.05fr_0.95fr]">
+          <div className="flex flex-col justify-center pt-28 pb-0 lg:py-32">
             <SectionLabel>El contexto detrás del código</SectionLabel>
             <h1 className="mt-4 max-w-xl font-display text-4xl font-semibold tracking-tight text-balance md:text-6xl">
               Hola, soy Candela
@@ -53,7 +53,7 @@ export function AboutPage() {
           <h2 className="text-sm font-medium text-accent">Formación</h2>
           <ul className="mt-6 grid gap-4">
             {education.map((item) => (
-              <li key={item.title} className="flex flex-col gap-1 border-l border-line pl-4 md:flex-row md:items-baseline md:justify-between">
+              <li key={item.title} className="flex flex-col gap-1 border-l border-line pl-4 lg:flex-row lg:items-baseline lg:justify-between">
                 <p className="font-medium">
                   {item.title}
                   <span className="text-muted"> · {item.place}</span>

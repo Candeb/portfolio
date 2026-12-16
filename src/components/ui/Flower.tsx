@@ -71,7 +71,7 @@ export function Flower({ variant = "sky", className = "", spin = false }: Flower
 
 export function FlowerRow({ start = 0, className = "mb-10" }: { start?: number; className?: string }) {
   return (
-    <div className={`flex items-end justify-between gap-2 ${className}`}>
+    <div className={`flex min-w-0 items-end justify-between gap-1 sm:gap-2 ${className}`}>
       {Array.from({ length: 6 }, (_, index) => {
         const variant = order[(start + index) % order.length];
         return (

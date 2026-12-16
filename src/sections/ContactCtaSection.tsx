@@ -20,7 +20,7 @@ export function ContactCtaSection() {
       </p>
       <a
         href={`mailto:${profile.email}`}
-        className="mt-8 inline-block font-display text-2xl font-semibold tracking-tight underline-offset-4 hover:text-accent md:text-3xl"
+        className="mt-8 block max-w-full font-display text-xl font-semibold tracking-tight break-words underline-offset-4 hover:text-accent sm:text-2xl md:text-3xl"
       >
         {profile.email}
       </a>

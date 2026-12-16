@@ -19,9 +19,9 @@ const tones = {
 export function PageHeader({ label, title, children, tone = "mint" }: PageHeaderProps) {
   return (
     <header className={`relative min-h-[28rem] overflow-hidden md:min-h-[33rem] ${tones[tone]}`}>
-      <Flower variant="coral" className="absolute top-24 right-3 w-24 sm:w-32 md:right-10 md:w-44" />
-      <Flower variant="gold" className="absolute right-24 bottom-2 hidden w-28 md:inline-block lg:right-56 lg:w-36" />
-      <div className="relative z-10 mx-auto w-full max-w-6xl py-32 pr-28 pl-5 md:py-40 md:pr-80 md:pl-8">
+      <Flower variant="coral" className="absolute right-3 bottom-4 w-16 sm:top-24 sm:bottom-auto sm:w-28 md:right-10 md:w-44" />
+      <Flower variant="gold" className="absolute right-24 bottom-2 hidden w-28 lg:inline-block lg:right-56 lg:w-36" />
+      <div className="relative z-10 mx-auto w-full max-w-6xl px-5 py-28 sm:py-32 sm:pr-40 md:py-40 md:pr-80 md:pl-8">
         <SectionLabel>{label}</SectionLabel>
         <h1 className="mt-4 max-w-3xl font-display text-4xl font-semibold tracking-tight text-balance md:text-6xl">
           {title}

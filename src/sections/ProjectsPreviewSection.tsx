@@ -15,7 +15,7 @@ export function ProjectsPreviewSection() {
         <div className="flex items-center justify-between">
           <SectionLabel index="03">Proyectos</SectionLabel>
         </div>
-        <div className="mt-4 flex flex-col justify-between gap-6 md:flex-row md:items-end">
+        <div className="mt-4 flex flex-col justify-between gap-6 lg:flex-row lg:items-end">
           <div>
             <h2 className="max-w-xl font-display text-4xl font-semibold tracking-tight text-balance md:text-5xl">
               Contenido en construcción
